@@ -10,13 +10,49 @@ This wiki links to information about Rep. Roger Williams, who represents U.S. Co
 
 [Campaign Website](https://www.rogerforcongress.com/)  [The old campaign website on The Wayback Machine](https://web.archive.org/web/20181005200950/https://www.rogerforcongress.com/)  (In October 2018, less than a month to the election, Williams revamped his website and deleted all his stances on issues.)
 
-## Minor Links
+## Fun Stuff
 
-[Ballotpedia](https://ballotpedia.org/Roger_Williams_(Texas)) (History of elections)
+[Roger Williams's Donkey Whisperer Commercial](https://www.youtube.com/watch?v=F6etfJgZQ7A)
+
+**_NEED_** Video of Roger Williams forgetting where his district is.
+
+## Minor Links
 
 [PolitiFact Texas](https://www.politifact.com/personalities/roger-williams/)  Right now (Nov. 2018), more false than true.
 
+[GovTrack](https://www.govtrack.us/congress/members/roger_williams/412578) (Legislative record) 
+
+[Ballotpedia](https://ballotpedia.org/Roger_Williams_(Texas)) (History of elections)
+
 [OpenSecrets](https://www.opensecrets.org/members-of-congress/contributors?cid=N00030602&cycle=2018&type=I) (Campaign finance records)  [The breakdown by industry](https://www.opensecrets.org/members-of-congress/industries?cid=N00030602&cycle=2018) shows that Williams gets more than 50% of his money from "Finance, Insurance & Real Estate" companies.  He does this while serving on Congress's [Financial Services Committee](https://williams.house.gov/about/committees).
 
+## Time In Congress
+
+In his 6 years in Congress, Roger Williams has authored 1 bill that passed.  [H.R. 3060 (113th)](https://www.govtrack.us/congress/bills/113/hr3060) named the post office in Burleson, TX.  He has another bill [H.R. 3213 (114th)](https://www.govtrack.us/congress/bills/114/hr3213) on bonuses that was included into another bill that passed.  
+
+Roger Williams was [investigated for ethics violations](https://oce.house.gov/reports/investigations/oce-referral-regarding-rep-roger-williams).  He introduced a bill amendment that made it legal for a car dealership to loan you a car that had been recalled because of a safety problem.  The ethics problem was not that this law would be repugnant, but that Williams did not reveal that he owned a car dealership that would benefit from this law.  The committee dismissed the matter, concluding "the Williams Amendment could have affected Representative Williams’ personal financial interests, however the totality of the circumstances surrounding Representative Williams’ actions did not create a reasonable inference of improper conduct."
+
+Roger Williams cosponsored [H.R. 861 (115th)](https://www.congress.gov/bill/115th-congress/house-bill/861/text) whose entire text is "The Environmental Protection Agency shall terminate on December 31, 2018.".  I have not found any comment on how, after terminating the EPA, he would prevent Colorado from dumping its pollution into the Colorado River and other rivers which run through TX-25.
+
+Roger Williams founded the Baseball Caucus, which has allowed him to meet Hall of Fame baseball players.  That must be quite a treat for a former college baseball player and coach.  But Texas's 25th district has one professional baseball team, the AA [Cleburne Railroaders](http://www.railroaderbaseball.com/).  Williams is not a member of the Rural Caucus, Rural Broadband Caucus, nor Beef Caucus, despite representing a district with low internet connectivity and more than 18,000 cattle ranches.
+
+Roger Williams's 2018 campaign spent [$13,121 at Mar-A-Lago](https://www.opensecrets.org/members-of-congress/expenditures?cid=N00030602&cycle=2018), a club owned by President Trump.  The club is more than 900 miles from his office in Washington, D.C. and more than 1200 miles from any part of his district.
+
+Roger Williams claims to live in the district, but [his disclosures](https://www.opensecrets.org/personal-finances/assets/Roger-Williams?cid=N00030602&year=2012) show him owning property in Graford, Weatherford, and Fort Worth, which are not in TX-25.  Moreover, his [car dealership](http://www.rogerwilliams.com/) in Weatherford, TX.
+
+## Protests by Constituents
+
+[Town Hall without Roger Willams](https://www.statesman.com/NEWS/20170515/Town-hall-meeting-draws-more-than-400-people-in-East-Austin)  Roger Williams does not have open Town Halls to meet with constituents.  Some in East Austin threw a Town Hall without him.
+
+[Voters denied entry](https://www.youtube.com/watch?v=w8tflUmQXvI&t=15s)  Roger Williams had an event hosted by Americans for Prosperity.  Constituents got tickets, but were denied entry into the event.
+  
+[Voters ignored](https://www.youtube.com/watch?v=6JVLYlXdfCE&t=1s)  Constituents visited Roger Williams office and were not seen.
+
+
+## Others (need to be categorized)
+
+[Congress.gov ](https://www.congress.gov/member/roger-williams/W000816) (Tracks bills Williams has (co)sponsored.)
+
+[League of Women Voters' 2018 Voter Guide](https://lwvaustin.org/votersguide/LWVAA-GEVG-2018-ENG-FINAL-web.pdf) The LWV is a non-partisan group that tries to inform voters by publishing a [guide](https://my.lwv.org/texas/voters-guide).  They ask questions of all candidates and publish the answers.  William's entry in the guide?  "No Response."
 
 
