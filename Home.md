@@ -38,6 +38,10 @@ Roger Williams cosponsored [H.R. 861 (115th)](https://www.congress.gov/bill/115t
 
 Roger Williams founded the Baseball Caucus, which has allowed him to meet Hall of Fame baseball players.  That must be quite a treat for a former college baseball player and coach.  But Texas's 25th district has one professional baseball team, the AA [Cleburne Railroaders](http://www.railroaderbaseball.com/).  Williams is not a member of the Rural Caucus, Rural Broadband Caucus, nor Beef Caucus, despite representing a district with low internet connectivity and more than 18,000 cattle ranches.
 
+Roger Williams is the coach for the Republican side in the annual congressional baseball game.  Since 2012, the Republicans have won 1 game and lost 5.  
+
+Roger Williams was present in June 2018 when a gunman attacked a practice of the Republican baseball team.  One of Williams's staff, Zack Barth, was shot.  After the shooting, Roger Williams said [it was wrong to call for gun control](https://www.kxan.com/news/local/rep-roger-williams-wrong-to-call-for-gun-control-in-wake-of-attack_20180227104706686/994754818).  Williams said, "I think this person has genuine issues, mental illness...".  Roger Williams has co-sponsored 4 bills to repeal the ACA ("ObamaCare") which [improved coverage for mental illness](https://www.samhsa.gov/sites/default/files/samhsa_infographic2_final_banner_rev_r111314b.pdf): HR45 (113th), HR2575 (113th), HR2682 (113th), and HR3121 (113th).
+
 Roger Williams's 2018 campaign spent [$13,121 at Mar-A-Lago](https://www.opensecrets.org/members-of-congress/expenditures?cid=N00030602&cycle=2018), a club owned by President Trump.  The club is more than 900 miles from his office in Washington, D.C. and more than 1200 miles from any part of his district.
 
 Roger Williams claims to live in the district, but [his disclosures](https://www.opensecrets.org/personal-finances/assets/Roger-Williams?cid=N00030602&year=2012) show him owning property in Graford, Weatherford, and Fort Worth, which are not in TX-25.  Moreover, his [car dealership](http://www.rogerwilliams.com/) in Weatherford, TX, which is not in TX-25.
