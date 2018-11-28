@@ -44,7 +44,7 @@ Roger Williams was present in June 2018 when a gunman attacked a practice of the
 
 Roger Williams's 2018 campaign spent [$13,121 at Mar-A-Lago](https://www.opensecrets.org/members-of-congress/expenditures?cid=N00030602&cycle=2018), a club owned by President Trump.  The club is more than 900 miles from his office in Washington, D.C. and more than 1200 miles from any part of his district.
 
-Roger Williams claims to live in the district, but [his disclosures](https://www.opensecrets.org/personal-finances/assets/Roger-Williams?cid=N00030602&year=2012) show him owning property in Graford, Weatherford, and Fort Worth, which are not in TX-25.  Moreover, his [car dealership](http://www.rogerwilliams.com/) in Weatherford, TX, which is not in TX-25.
+Roger Williams claims to live in the district, but [his disclosures](https://www.opensecrets.org/personal-finances/assets/Roger-Williams?cid=N00030602&year=2012) show him owning property in Graford, Weatherford, and Fort Worth, which are not in TX-25.  Moreover, his [car dealership](http://www.rogerwilliams.com/) is in Weatherford, TX, which is not in TX-25.
 
 ## Protests by Constituents
 
