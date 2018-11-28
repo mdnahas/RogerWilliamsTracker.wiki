@@ -1,6 +1,6 @@
 # Roger Williams Tracker
 
-This wiki links to information about Rep. Roger Williams, who represents U.S. Congressional District Texas 25.  The district contains parts of Austin and a rural area that lies mostly between Austin and Fort Worth, west of Interstate 35.  
+This wiki links to information about Rep. Roger Williams, who represents [Texas's 25th U.S. Congressional District](District).  The district contains parts of Austin and a rural area that lies mostly between Austin and Fort Worth, west of Interstate 35.  
 
 ## Major Links
 
