@@ -16,6 +16,8 @@ This wiki links to information about Rep. Roger Williams, who represents [Texas'
 
 **_NEED_** Video of Roger Williams forgetting where his district is.
 
+Roger Williams posted [a photo on Twitter saying he met constituents at Terry Black's BBQ](https://twitter.com/reprwilliams/status/1033087911112192000?s=21&fbclid=IwAR3Gp-4UHLQBK3VkHC22KSRpRAMVJd1p9lAIq2VJ9_Kbx691tW6MCTAfldY).  Terry Black's BBQ is in TX-21, not TX-25.
+
 ## Minor Links
 
 [PolitiFact Texas](https://www.politifact.com/personalities/roger-williams/)  Right now (Nov. 2018), more false than true.
