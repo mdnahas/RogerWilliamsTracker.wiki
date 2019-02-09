@@ -20,6 +20,8 @@ TX-25 was hit by floods in October 2018, during the campaign.  Roger Williams we
 
 Roger Williams posted [a photo on Twitter saying he met constituents at Terry Black's BBQ](https://twitter.com/reprwilliams/status/1033087911112192000?s=21&fbclid=IwAR3Gp-4UHLQBK3VkHC22KSRpRAMVJd1p9lAIq2VJ9_Kbx691tW6MCTAfldY).  Terry Black's BBQ is in TX-21, not TX-25.
 
+Roger Williams got to meet President Trump as he entered for the State of the Union.  Trump had been in Washington 2 years, and Rep. Williams [introduces himself](https://www.statesman.com/news/20190208/herman-what-one-texas-lawmaker-told-president-before-his-speech).  
+
 ## Minor Links
 
 [PolitiFact Texas](https://www.politifact.com/personalities/roger-williams/)  Right now (Nov. 2018), more false than true.
