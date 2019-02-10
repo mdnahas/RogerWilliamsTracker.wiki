@@ -22,6 +22,8 @@ Roger Williams posted [a photo on Twitter saying he met constituents at Terry Bl
 
 Roger Williams got to meet President Trump as he entered for the State of the Union.  Trump had been in Washington 2 years, and Rep. Williams [introduces himself](https://www.statesman.com/news/20190208/herman-what-one-texas-lawmaker-told-president-before-his-speech).  
 
+Roger Williams played 3 years of minor league baseball.  He had [2 home runs and 14 hit-by-pitch](https://www.baseball-reference.com/register/player.fcgi?id=willia018joh).
+
 ## Minor Links
 
 [PolitiFact Texas](https://www.politifact.com/personalities/roger-williams/)  Right now (Nov. 2018), more false than true.
