@@ -26,6 +26,8 @@ Roger Williams played 3 years of minor league baseball.  He had [2 home runs and
 
 Roger Williams asked a witness, "Yes or no, are you a Socialist or a Capitalist?"  She answered ["Yes or No?  Yes."](https://secondnexus.com/news/roger-williams-hearing-yes-no/?fbclid=IwAR2jcvOd-USrtyiLK_y4y2vzBOq_2vTwxpVy5HvGY4WKVMPIizr2JPP_XJ4)
 
+[Roger Williams doesn't enjoy Home Depot](https://twitter.com/RepRWilliams/status/1170029635742121985/photo/1)
+
 ## Minor Links
 
 [PolitiFact Texas](https://www.politifact.com/personalities/roger-williams/)  Right now (Nov. 2018), more false than true.
