@@ -40,6 +40,10 @@ Roger Williams asked a witness, "Yes or no, are you a Socialist or a Capitalist?
 
 In 2020, Roger was the 17th [richest member of Congress](https://en.wikipedia.org/wiki/List_of_current_members_of_the_United_States_Congress_by_wealth).
 
+[2020 January 22 interview with FOX7 Austin](https://www.fox7austin.com/video/646959) Discusses impeachment, China tariffs, and USMCA.  
+
+[2018 August 31 interview KVUE Austin.](https://www.kvue.com/article/news/politics/texas-this-week/texas-this-week-rep-roger-williams-r/269-589756056) Discusses immigration, school shootings, Dept. of Education,  
+
 ## Time In Congress
 
 In his 6 years in Congress, Roger Williams has authored 1 bill that passed.  [H.R. 3060 (113th)](https://www.govtrack.us/congress/bills/113/hr3060) named the post office in Burleson, TX.  He has another bill [H.R. 3213 (114th)](https://www.govtrack.us/congress/bills/114/hr3213) on bonuses that was included into another bill that passed.  
@@ -57,6 +61,10 @@ Roger Williams was present in June 2018 when a gunman attacked a practice of the
 Roger Williams's 2018 campaign spent [$13,121 at Mar-A-Lago](https://www.opensecrets.org/members-of-congress/expenditures?cid=N00030602&cycle=2018), a club owned by President Trump.  The club is more than 900 miles from his office in Washington, D.C. and more than 1200 miles from any part of his district.
 
 Roger Williams claims to live in the district, but [his disclosures](https://www.opensecrets.org/personal-finances/assets/Roger-Williams?cid=N00030602&year=2012) show him owning property in Graford, Weatherford, and Fort Worth, which are not in TX-25.  Moreover, his [car dealership](http://www.rogerwilliams.com/) is in Weatherford, TX, which is not in TX-25.
+
+## Elections
+
+In 2020, Williams had a primary challenger, Keith Neuendorff. He said he ran because of bad interactions with Roger Williams's staff.  [American Statesman interview with Keith Neuendorff](https://www.statesman.com/news/20200211/interview-texas-house-district-25-candidate-keith-neuendorff)  The American Statesman also interviewed [the Democratic Primary contestants, Julie Oliver and Heidi Sloan](https://www.youtube.com/watch?v=sLlkQ42XOe4).  There is no interview of Roger Williams.  
 
 ## Protests by Constituents
 
