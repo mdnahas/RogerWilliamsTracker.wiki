@@ -38,6 +38,8 @@ Roger Williams asked a witness, "Yes or no, are you a Socialist or a Capitalist?
 
 [OpenSecrets](https://www.opensecrets.org/members-of-congress/contributors?cid=N00030602&cycle=2018&type=I) (Campaign finance records)  [The breakdown by industry](https://www.opensecrets.org/members-of-congress/industries?cid=N00030602&cycle=2018) shows that Williams gets more than 50% of his money from "Finance, Insurance & Real Estate" companies.  He does this while serving on Congress's [Financial Services Committee](https://williams.house.gov/about/committees).
 
+In 2020, Roger was the 17th [richest member of Congress](https://en.wikipedia.org/wiki/List_of_current_members_of_the_United_States_Congress_by_wealth).
+
 ## Time In Congress
 
 In his 6 years in Congress, Roger Williams has authored 1 bill that passed.  [H.R. 3060 (113th)](https://www.govtrack.us/congress/bills/113/hr3060) named the post office in Burleson, TX.  He has another bill [H.R. 3213 (114th)](https://www.govtrack.us/congress/bills/114/hr3213) on bonuses that was included into another bill that passed.  
