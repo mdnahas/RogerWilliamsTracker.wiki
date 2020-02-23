@@ -42,7 +42,7 @@ In 2020, Roger was the 17th [richest member of Congress](https://en.wikipedia.or
 
 [2020 January 22 interview with FOX7 Austin](https://www.fox7austin.com/video/646959) Discusses impeachment, China tariffs, and USMCA.  
 
-[2018 August 31 interview KVUE Austin.](https://www.kvue.com/article/news/politics/texas-this-week/texas-this-week-rep-roger-williams-r/269-589756056) Discusses immigration, school shootings, Dept. of Education,  
+[2018 August 31 interview KVUE Austin.](https://www.kvue.com/article/news/politics/texas-this-week/texas-this-week-rep-roger-williams-r/269-589756056)   Says "I never wanted to be a congressman.".   Gets asked "We've received some concerns from some of our viewers who say they would like to see you be more accessible, they'd like to see more town halls with you, they'd like to see greater opportunities to speak with you. What do you say to that criticism?"   Discusses immigration, school shootings, Dept. of Education, Supreme Court, and NAFTA.
 
 ## Time In Congress
 
