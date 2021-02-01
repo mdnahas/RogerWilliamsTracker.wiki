@@ -64,9 +64,9 @@ Roger Williams's 2018 campaign spent [$13,121 at Mar-A-Lago](https://www.opensec
 
 Roger Williams claims to live in the district, but [his disclosures](https://www.opensecrets.org/personal-finances/assets/Roger-Williams?cid=N00030602&year=2012) show him owning property in Graford, Weatherford, and Fort Worth, which are not in TX-25.  Moreover, his [car dealership](http://www.rogerwilliams.com/) is in Weatherford, TX, which is not in TX-25.
 
-On January 6th 2021, Roger Williams [voted to object to the counting the Elector College votes from Pennsylvania and Arizona](https://www.texastribune.org/2021/01/07/texans-congress-vote-electoral-college-certification/).  This was after the storming of the Capitol by rioters.  [The TCU faculty considered a vote to recommend he be removed as a Trustee of the university.](https://www.star-telegram.com/news/politics-government/article248743955.html)  On January 20th, in [a tweet](https://twitter.com/RepRWilliams/status/1351915070398332932), he acknowledged that Joseph Biden was the President.
+On January 6th 2021, Roger Williams [voted to object to the counting the Elector College votes from Pennsylvania and Arizona](https://www.texastribune.org/2021/01/07/texans-congress-vote-electoral-college-certification/).  He speaks against Pennsylvania's Electors' votes at 1:34:38 in [this video](https://www.c-span.org/video/?507672-104/house-rejects-objection-pennsylvania-electoral-votes-282-138).  This was after the storming of the Capitol by rioters.  [The TCU faculty considered a vote to recommend he be removed as a Trustee of the university.](https://www.star-telegram.com/news/politics-government/article248743955.html)  On January 20th, in [a tweet](https://twitter.com/RepRWilliams/status/1351915070398332932), he acknowledged that Joseph Biden was the President.
 
-
+On January 11th 2021, Roger Williams was [quoted as saying](https://www.cleburnetimesreview.com/news/rep-roger-williams-reflects-on-capitol-storming/article_f9300d1e-545a-11eb-a579-43fcaf5fcbae.html), "Everybody is blaming everybody right now. The main thing we’ve got to understand, whoever they were, they’re domestic terrorists. That’s the bottom line.  Whether they’re Trump people, whether they’re ANTIFA or Black Lives Matter, whether they’re Boy Scouts for crying out loud, you can’t condone this. And we don’t condone it."
 
 ## Elections
 
