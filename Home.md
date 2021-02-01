@@ -62,6 +62,10 @@ Roger Williams's 2018 campaign spent [$13,121 at Mar-A-Lago](https://www.opensec
 
 Roger Williams claims to live in the district, but [his disclosures](https://www.opensecrets.org/personal-finances/assets/Roger-Williams?cid=N00030602&year=2012) show him owning property in Graford, Weatherford, and Fort Worth, which are not in TX-25.  Moreover, his [car dealership](http://www.rogerwilliams.com/) is in Weatherford, TX, which is not in TX-25.
 
+On January 6th 2021, Roger Williams [voted to object to the counting the Elector College votes from Pennsylvania and Arizona](https://www.texastribune.org/2021/01/07/texans-congress-vote-electoral-college-certification/).  This was after the storming of the Capitol by rioters.  [The TCU faculty considered a vote to recommend he be removed as a Trustee of the university.](https://www.star-telegram.com/news/politics-government/article248743955.html)  On January 20th, in [a tweet](https://twitter.com/RepRWilliams/status/1351915070398332932), he acknowledged that Joseph Biden was the President.
+
+
+
 ## Elections
 
 In 2020, Williams had a primary challenger, Keith Neuendorff. He said he ran because of bad interactions with Roger Williams's staff.  [American Statesman interview with Keith Neuendorff](https://www.statesman.com/news/20200211/interview-texas-house-district-25-candidate-keith-neuendorff)  The American Statesman also interviewed [the Democratic Primary contestants, Julie Oliver and Heidi Sloan](https://www.youtube.com/watch?v=sLlkQ42XOe4).  There is no interview of Roger Williams.  
