@@ -10,6 +10,8 @@ This wiki links to information about Rep. Roger Williams, who represents [Texas'
 
 [Campaign Website](https://www.rogerforcongress.com/)  [The old campaign website on The Wayback Machine](https://web.archive.org/web/20181005200950/https://www.rogerforcongress.com/)  (In October 2018, less than a month to the election, Williams revamped his website and deleted all his stances on issues.)
 
+[C-Span videos of Roger Williams](https://www.c-span.org/person/?rogerwilliams04)
+
 ## Fun Stuff
 
 [Roger Williams's Donkey Whisperer Commercial](https://www.youtube.com/watch?v=F6etfJgZQ7A)
